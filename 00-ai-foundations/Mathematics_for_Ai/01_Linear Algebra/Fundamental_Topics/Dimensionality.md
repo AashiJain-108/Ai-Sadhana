@@ -6,6 +6,8 @@ A dimension describes the number of independent directions or coordinates requir
 
 It provides a way to describe the structure of a space and the amount of information needed to specify an element within it.
 
+No of axis = Rank = Dimension
+
 ---
 
 For example, consider describing the location of a person:

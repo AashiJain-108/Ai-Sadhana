@@ -6,7 +6,7 @@ A dimension describes the number of independent directions or coordinates requir
 
 It provides a way to describe the structure of a space and the amount of information needed to specify an element within it.
 
-No of axis = Rank = Dimension
+No of axis = Rank = No of Dimensions
 
 ---
 
@@ -122,3 +122,15 @@ Many real-world datasets contain a large number of features:
 * The **curse of dimensionality**
 
 **Note:** Techniques such as **Principal Component Analysis (PCA)** and other dimensionality reduction methods help transform data into lower-dimensional representations while attempting to preserve important information.
+
+
+
+| Term | Meaning | In our example |
+|---|---|---|
+| **Element** | One number inside the tensor | `1`, `2`, `3`, `4`, `5`, `6` are the elements |
+| **Dimension** | How many positions you need to locate an element. It is also called the number of **axes**. | This table has **2** dimensions (row and column) |
+| **Axis** | One direction you can move along. Counting starts at 0. | **Axis 0** goes down the rows. **Axis 1** goes across the columns. |
+| **Shape** | How many items there are along each axis, written in brackets | **(2, 3)**, meaning 2 rows and 3 columns |
+| **Size** | The total number of elements (multiply the shape numbers) | 2 × 3 = **6** |
+| **Index** | The position of an element. **Python starts counting from 0.** | The first row is row 0, the first column is column 0 |
+| **Data type (dtype)** | The kind of numbers stored, such as whole numbers (`int`) or decimals (`float`) | Whole numbers here |

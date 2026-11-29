@@ -49,3 +49,13 @@ In simplified form:
 ### Source
 
 Andriy Burkov, *The Hundred-Page Machine Learning Book*
+
+# ML Analogy
+
+| Student | Machine Learning Model |
+| :--- | :--- |
+| Answers questions | Makes predictions |
+| Receives marks | Calculates loss |
+| Identifies mistakes | Computes gradients |
+| Improves approach | Updates parameters |
+| Takes another test | Repeats training |

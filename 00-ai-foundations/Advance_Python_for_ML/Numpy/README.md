@@ -13,7 +13,7 @@ For better understanding of topic and forming a mental model, I would recommend 
 
 ### Functions and Methods Overview
 
-Here is a list of some useful NumPy functions and methods names ordered in categories. See Routines for the full list.
+some useful NumPy functions and methods names ordered in categories. 
 
 - **Array Creation:**
 arange, array, copy, empty, empty_like, eye, fromfile, fromfunction, identity, linspace, logspace, mgrid, ogrid, ones, ones_like, r, zeros, zeros_like
